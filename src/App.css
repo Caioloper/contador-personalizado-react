@@ -1,0 +1,18 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container-num-config{
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.container-acoes-contador{
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
